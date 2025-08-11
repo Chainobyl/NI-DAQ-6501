@@ -1,0 +1,5 @@
+12:59:13.245 11/8/2025	 Event:Did Something	 Type: Broadcast	 Removed from: NI DAQ-6501.lvlib	 TypeCloneable
+12:59:17.390 11/8/2025	 Event:Do Something	 Type: Request	 Removed from: NI DAQ-6501.lvlib	 TypeCloneable
+12:59:21.273 11/8/2025	 Event:Do Something Else	 Type: Request	 Removed from: NI DAQ-6501.lvlib	 TypeCloneable
+12:59:24.169 11/8/2025	 Event:Do Something Else and Wait for Reply	 Type: Request and Wait	 Removed from: NI DAQ-6501.lvlib	 TypeCloneable
+12:59:33.507 11/8/2025	 New Module added, Name: NI DAQ-6501	 Type: Cloneable	 Description: 
