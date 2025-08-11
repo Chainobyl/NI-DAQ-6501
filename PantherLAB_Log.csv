@@ -3,3 +3,5 @@
 12:59:21.273 11/8/2025	 Event:Do Something Else	 Type: Request	 Removed from: NI DAQ-6501.lvlib	 TypeCloneable
 12:59:24.169 11/8/2025	 Event:Do Something Else and Wait for Reply	 Type: Request and Wait	 Removed from: NI DAQ-6501.lvlib	 TypeCloneable
 12:59:33.507 11/8/2025	 New Module added, Name: NI DAQ-6501	 Type: Cloneable	 Description: 
+13:12:17.560 11/8/2025	 New Event added to: NI DAQ-6501.lvlib	 Type: Cloneable	 Name:Set device name	 Type:Request	 Scope:Public Request	 Description: Sets selected device name to private data cluster.
+13:22:37.057 11/8/2025	 New Event added to: NI DAQ-6501.lvlib	 Type: Cloneable	 Name:Device name set	 Type:Broadcast	 Scope:Public Request	 Description: Triggers after the name of the device has been changed.
